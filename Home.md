@@ -16,7 +16,7 @@ In this developer journey, we will create an Alexa skill using Watson Conversati
 
 # Author
 
-By Niklas Heidloff and Mark Sturdevant
+By [Niklas Heidloff](https://developer.ibm.com/code/advocates/niklas-heidloff/) and [Mark Sturdevant](https://developer.ibm.com/code/advocates/mark-sturdevant/)
 
 # Code
 
