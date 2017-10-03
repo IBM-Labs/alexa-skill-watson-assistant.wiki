@@ -28,7 +28,7 @@ By [Niklas Heidloff](https://developer.ibm.com/code/advocates/niklas-heidloff/) 
 
 # Video
 
-* Coming soon
+* https://www.youtube.com/watch?v=4cTSkX0wSV8
 
 # Overview
 
