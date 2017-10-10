@@ -69,7 +69,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-Coming soon
+* https://developer.ibm.com/code/2017/10/09/create-serverless-amazon-alexa-skill-context-memory-powered-watson-conversation-weather-channel-data/
 
 # Links
 * [Watson Node.js SDK](https://github.com/watson-developer-cloud/node-sdk)
