@@ -52,9 +52,10 @@ When the reader has completed this journey, they will understand how to:
 2. Alexa invokes IBM Cloud Functions with input text.
 3. The action gets the conversation context from Redis (if any).
 4. The action gets a response from Watson Conversation.
-5. The response context is stored in Redis.
-6. The response text is sent back to Alexa.
-7. Alexa replies to the user.
+5. Use the Weather Channel Data service to lookup locations and forecasts.
+6. The response context is stored in Redis.
+7. The response text is sent back to Alexa.
+8. Alexa replies to the user.
 
 # Included components
 
